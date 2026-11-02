@@ -38,3 +38,5 @@ Debug/
 *.user
 #assimp-5.3.1/cmake_uninstall.cmake
 #assimp-5.3.1/revision.h
+config.bat
+node_modules
